@@ -1,0 +1,22 @@
+# Build
+bin/
+obj/
+
+# Configurações locais
+appsettings.json
+appsettings.Development.json
+
+# Variáveis de ambiente
+.env
+*.env
+
+# Visual Studio / VS Code
+.vs/
+.vscode/
+*.user
+
+# Docker volumes
+postgres_data/
+
+# dotnet tools
+.config/
